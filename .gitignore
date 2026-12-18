@@ -1,0 +1,15 @@
+# Dependencies and package-manager caches
+node_modules/
+.pnpm-store/
+
+# Local conversation data, logs, archives and recovery state
+*.jsonl
+*.jsonl.gz
+recovery-state.json
+archive/
+
+# Temp files
+*.tmp
+*.log
+Thumbs.db
+.DS_Store

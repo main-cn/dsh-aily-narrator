@@ -1,0 +1,67 @@
+{
+  "name": "dsh-aily-narrator",
+  "version": "0.1.0",
+  "description": "Experimental DSH plugin that builds screen-reader-friendly reading scripts from completed assistant replies.",
+  "license": "MIT",
+  "author": "main-cn",
+  "homepage": "https://github.com/main-cn/dsh-aily-narrator#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/main-cn/dsh-aily-narrator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/main-cn/dsh-aily-narrator/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "a11y",
+    "accessibility",
+    "screen-reader",
+    "text-to-speech"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "scripts",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "dependencies": {
+    "claude-a11y": "^1.1.0",
+    "markdown-it": "^14.3.4"
+  }
+}

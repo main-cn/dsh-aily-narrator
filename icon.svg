@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <title>A11y narrator</title>
+  <path d="M10 6.5h16a4.5 4.5 0 0 1 4.5 4.5v9.5a4.5 4.5 0 0 1-4.5 4.5h-7.7l-6.8 4.2v-4.2H10A4.5 4.5 0 0 1 5.5 20.5V11A4.5 4.5 0 0 1 10 6.5z" fill="none" stroke="#2d728c" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M12 12.2h12M12 16.2h12M12 20.2h7" fill="none" stroke="#62a4b8" stroke-width="2" stroke-linecap="round"/>
+</svg>

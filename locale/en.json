@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "A11y narrator",
+    "description": "Records completed assistant replies, marks text, code, tables and tool steps as read, special, silent or notice, and adds a Reading script panel below the composer with local browser speech playback. No AI or cloud speech service is used."
+  }
+}
